@@ -1,0 +1,11 @@
+Test 2: Utilities Module
+✓ Utilities module working
+  Returns calculated: 0.0100
+✗ Utilities test failed: -1
+
+Test 3: Feature Engineering Module
+✓ Feature engineering working
+  Features created: 169 columns
+  Observations: 496
+
+Test 4: Regime Detection Module

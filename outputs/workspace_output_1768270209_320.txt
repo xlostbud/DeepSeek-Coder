@@ -1,0 +1,30 @@
+  GB prediction: -0.013687
+  GB prediction interval (90%): [-0.030359, 0.021440]
+
+Test 6: Walk-Forward Validation Module
+✓ Walk-forward validation working
+  Windows validated: 9
+  Models tested: 3
+  Best model (RMSE): moving_average
+
+Test 7: Evaluation Module
+✓ Evaluation working
+  model_a: MAE=0.007673, RMSE=0.009603
+  model_b: MAE=0.011996, RMSE=0.014976
+
+================================================================================
+TEST SUMMARY
+================================================================================
+
+Tests Passed: 6/7
+  config              : ✓ PASSED
+  utils               : ✗ FAILED
+  feature_engineering : ✓ PASSED
+  regime_detection    : ✓ PASSED
+  models              : ✓ PASSED
+  walk_forward        : ✓ PASSED
+  evaluation          : ✓ PASSED
+
+Test Completed: 2026-01-13 02:10:40.005122
+
+⚠️  6 test(s) failed. Please check errors above.

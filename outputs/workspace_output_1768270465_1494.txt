@@ -1,0 +1,226 @@
+2026-01-13 02:14:26,054 - crypto_system - INFO - Initialized FeatureEngineer
+2026-01-13 02:14:26,055 - crypto_system - INFO - Creating features for 500 observations
+2026-01-13 02:14:26,109 - crypto_system - INFO - Features created: 169 columns, 496 observations (removed 4 with target NaN)
+2026-01-13 02:14:27,038 - crypto_system - INFO - Initialized RegimeDetector
+2026-01-13 02:14:27,038 - crypto_system - INFO - Detecting market regimes...
+Model is not converging.  Current: 3272.650779095937 is not greater than 3272.8814136015985. Delta is -0.23063450566132815
+2026-01-13 02:14:27,069 - crypto_system - ERROR - Error in HMM regime detection: 'float' object does not support item assignment
+2026-01-13 02:14:27,071 - crypto_system - INFO - Trend regime detection completed
+2026-01-13 02:14:27,072 - crypto_system - INFO - Volatility regime detection completed
+2026-01-13 02:14:27,072 - crypto_system - INFO - Regime detection complete. Added 5 regime columns
+2026-01-13 02:14:27,087 - crypto_system - INFO - Initialized PersistenceModel
+2026-01-13 02:14:27,087 - crypto_system - INFO - PersistenceModel fitted
+2026-01-13 02:14:27,088 - crypto_system - INFO - Initialized MovingAverageModel
+2026-01-13 02:14:27,088 - crypto_system - INFO - MovingAverageModel fitted (window=24)
+2026-01-13 02:14:27,088 - crypto_system - INFO - Initialized GradientBoostingQuantileModel
+2026-01-13 02:14:27,088 - crypto_system - INFO - Fitting Gradient Boosting for 5 quantiles...
+2026-01-13 02:14:27,385 - crypto_system - INFO -   Quantile 0.1: fitted
+2026-01-13 02:14:27,717 - crypto_system - INFO -   Quantile 0.25: fitted
+2026-01-13 02:14:28,090 - crypto_system - INFO -   Quantile 0.5: fitted
+2026-01-13 02:14:28,427 - crypto_system - INFO -   Quantile 0.75: fitted
+2026-01-13 02:14:28,712 - crypto_system - INFO -   Quantile 0.9: fitted
+2026-01-13 02:14:28,713 - crypto_system - INFO - GradientBoostingQuantileModel fitted
+2026-01-13 02:14:28,721 - crypto_system - INFO - Initialized WalkForwardValidator
+2026-01-13 02:14:28,721 - crypto_system - INFO -   Initial train size: 500
+2026-01-13 02:14:28,721 - crypto_system - INFO -   Step size: 100
+2026-01-13 02:14:28,721 - crypto_system - INFO -   Min train size: 300
+2026-01-13 02:14:28,721 - crypto_system - INFO - Starting walk-forward validation...
+2026-01-13 02:14:28,721 - crypto_system - INFO - Created 9 walk-forward windows
+2026-01-13 02:14:28,721 - crypto_system - INFO - Initialized PersistenceModel
+2026-01-13 02:14:28,721 - crypto_system - INFO - Initialized MovingAverageModel
+2026-01-13 02:14:28,721 - crypto_system - INFO - Initialized GradientBoostingQuantileModel
+2026-01-13 02:14:28,721 - crypto_system - INFO - 
+Window 1/9: 2022-01-01 00:00:00 to 2022-01-25 23:00:00
+2026-01-13 02:14:28,723 - crypto_system - INFO - PersistenceModel fitted
+2026-01-13 02:14:28,726 - crypto_system - INFO -   persistence: MAE=0.018744, RMSE=0.023449, DirAcc=0.510, Coverage=0.670
+2026-01-13 02:14:28,726 - crypto_system - INFO - MovingAverageModel fitted (window=24)
+2026-01-13 02:14:28,729 - crypto_system - INFO -   moving_average: MAE=0.018416, RMSE=0.023591, DirAcc=0.490, Coverage=0.720
+2026-01-13 02:14:28,729 - crypto_system - INFO - Fitting Gradient Boosting for 5 quantiles...
+2026-01-13 02:14:29,281 - crypto_system - INFO -   Quantile 0.1: fitted
+2026-01-13 02:14:29,903 - crypto_system - INFO -   Quantile 0.25: fitted
+2026-01-13 02:14:30,557 - crypto_system - INFO -   Quantile 0.5: fitted
+2026-01-13 02:14:31,160 - crypto_system - INFO -   Quantile 0.75: fitted
+2026-01-13 02:14:31,697 - crypto_system - INFO -   Quantile 0.9: fitted
+2026-01-13 02:14:31,700 - crypto_system - INFO - GradientBoostingQuantileModel fitted
+2026-01-13 02:14:31,709 - crypto_system - INFO -   gb_quantile: MAE=0.019820, RMSE=0.025944, DirAcc=0.450, Coverage=0.580
+2026-01-13 02:14:31,709 - crypto_system - INFO - 
+Window 2/9: 2022-01-05 04:00:00 to 2022-01-30 03:00:00
+2026-01-13 02:14:31,710 - crypto_system - INFO - PersistenceModel fitted
+2026-01-13 02:14:31,713 - crypto_system - INFO -   persistence: MAE=0.031814, RMSE=0.036100, DirAcc=0.480, Coverage=0.400
+2026-01-13 02:14:31,713 - crypto_system - INFO - MovingAverageModel fitted (window=24)
+2026-01-13 02:14:31,716 - crypto_system - INFO -   moving_average: MAE=0.015072, RMSE=0.019754, DirAcc=0.480, Coverage=0.830
+2026-01-13 02:14:31,716 - crypto_system - INFO - Fitting Gradient Boosting for 5 quantiles...
+2026-01-13 02:14:32,240 - crypto_system - INFO -   Quantile 0.1: fitted
+2026-01-13 02:14:32,878 - crypto_system - INFO -   Quantile 0.25: fitted
+2026-01-13 02:14:33,531 - crypto_system - INFO -   Quantile 0.5: fitted
+2026-01-13 02:14:34,143 - crypto_system - INFO -   Quantile 0.75: fitted
+2026-01-13 02:14:34,676 - crypto_system - INFO -   Quantile 0.9: fitted
+2026-01-13 02:14:34,678 - crypto_system - INFO - GradientBoostingQuantileModel fitted
+2026-01-13 02:14:34,686 - crypto_system - INFO -   gb_quantile: MAE=0.015347, RMSE=0.020055, DirAcc=0.580, Coverage=0.800
+2026-01-13 02:14:34,687 - crypto_system - INFO - 
+Window 3/9: 2022-01-09 08:00:00 to 2022-02-03 07:00:00
+2026-01-13 02:14:34,688 - crypto_system - INFO - PersistenceModel fitted
+2026-01-13 02:14:34,691 - crypto_system - INFO -   persistence: MAE=0.021135, RMSE=0.025918, DirAcc=0.510, Coverage=0.590
+2026-01-13 02:14:34,691 - crypto_system - INFO - MovingAverageModel fitted (window=24)
+2026-01-13 02:14:34,693 - crypto_system - INFO -   moving_average: MAE=0.016364, RMSE=0.019887, DirAcc=0.490, Coverage=0.810
+2026-01-13 02:14:34,693 - crypto_system - INFO - Fitting Gradient Boosting for 5 quantiles...
+2026-01-13 02:14:35,203 - crypto_system - INFO -   Quantile 0.1: fitted
+2026-01-13 02:14:35,830 - crypto_system - INFO -   Quantile 0.25: fitted
+2026-01-13 02:14:36,490 - crypto_system - INFO -   Quantile 0.5: fitted
+2026-01-13 02:14:37,107 - crypto_system - INFO -   Quantile 0.75: fitted
+2026-01-13 02:14:37,627 - crypto_system - INFO -   Quantile 0.9: fitted
+2026-01-13 02:14:37,628 - crypto_system - INFO - GradientBoostingQuantileModel fitted
+2026-01-13 02:14:37,637 - crypto_system - INFO -   gb_quantile: MAE=0.017277, RMSE=0.021296, DirAcc=0.540, Coverage=0.680
+2026-01-13 02:14:37,637 - crypto_system - INFO - 
+Window 4/9: 2022-01-13 12:00:00 to 2022-02-07 11:00:00
+2026-01-13 02:14:37,639 - crypto_system - INFO - PersistenceModel fitted
+2026-01-13 02:14:37,641 - crypto_system - INFO -   persistence: MAE=0.032162, RMSE=0.037337, DirAcc=0.490, Coverage=0.380
+2026-01-13 02:14:37,641 - crypto_system - INFO - MovingAverageModel fitted (window=24)
+2026-01-13 02:14:37,644 - crypto_system - INFO -   moving_average: MAE=0.018682, RMSE=0.023828, DirAcc=0.510, Coverage=0.750
+2026-01-13 02:14:37,644 - crypto_system - INFO - Fitting Gradient Boosting for 5 quantiles...
+2026-01-13 02:14:38,167 - crypto_system - INFO -   Quantile 0.1: fitted
+2026-01-13 02:14:38,794 - crypto_system - INFO -   Quantile 0.25: fitted
+2026-01-13 02:14:39,462 - crypto_system - INFO -   Quantile 0.5: fitted
+2026-01-13 02:14:40,085 - crypto_system - INFO -   Quantile 0.75: fitted
+2026-01-13 02:14:40,612 - crypto_system - INFO -   Quantile 0.9: fitted
+2026-01-13 02:14:40,614 - crypto_system - INFO - GradientBoostingQuantileModel fitted
+2026-01-13 02:14:40,622 - crypto_system - INFO -   gb_quantile: MAE=0.018485, RMSE=0.022921, DirAcc=0.540, Coverage=0.680
+2026-01-13 02:14:40,622 - crypto_system - INFO - 
+Window 5/9: 2022-01-17 16:00:00 to 2022-02-11 15:00:00
+2026-01-13 02:14:40,624 - crypto_system - INFO - PersistenceModel fitted
+2026-01-13 02:14:40,626 - crypto_system - INFO -   persistence: MAE=0.022085, RMSE=0.027052, DirAcc=0.520, Coverage=0.620
+2026-01-13 02:14:40,627 - crypto_system - INFO - MovingAverageModel fitted (window=24)
+2026-01-13 02:14:40,629 - crypto_system - INFO -   moving_average: MAE=0.015407, RMSE=0.018437, DirAcc=0.480, Coverage=0.860
+2026-01-13 02:14:40,629 - crypto_system - INFO - Fitting Gradient Boosting for 5 quantiles...
+2026-01-13 02:14:41,182 - crypto_system - INFO -   Quantile 0.1: fitted
+2026-01-13 02:14:41,802 - crypto_system - INFO -   Quantile 0.25: fitted
+2026-01-13 02:14:42,462 - crypto_system - INFO -   Quantile 0.5: fitted
+2026-01-13 02:14:43,066 - crypto_system - INFO -   Quantile 0.75: fitted
+2026-01-13 02:14:43,588 - crypto_system - INFO -   Quantile 0.9: fitted
+2026-01-13 02:14:43,590 - crypto_system - INFO - GradientBoostingQuantileModel fitted
+2026-01-13 02:14:43,599 - crypto_system - INFO -   gb_quantile: MAE=0.015492, RMSE=0.018559, DirAcc=0.590, Coverage=0.700
+2026-01-13 02:14:43,599 - crypto_system - INFO - 
+Window 6/9: 2022-01-21 20:00:00 to 2022-02-15 19:00:00
+2026-01-13 02:14:43,600 - crypto_system - INFO - PersistenceModel fitted
+2026-01-13 02:14:43,603 - crypto_system - INFO -   persistence: MAE=0.019149, RMSE=0.023522, DirAcc=0.500, Coverage=0.710
+2026-01-13 02:14:43,604 - crypto_system - INFO - MovingAverageModel fitted (window=24)
+2026-01-13 02:14:43,606 - crypto_system - INFO -   moving_average: MAE=0.016137, RMSE=0.019777, DirAcc=0.500, Coverage=0.790
+2026-01-13 02:14:43,606 - crypto_system - INFO - Fitting Gradient Boosting for 5 quantiles...
+2026-01-13 02:14:44,138 - crypto_system - INFO -   Quantile 0.1: fitted
+2026-01-13 02:14:44,774 - crypto_system - INFO -   Quantile 0.25: fitted
+2026-01-13 02:14:45,457 - crypto_system - INFO -   Quantile 0.5: fitted
+2026-01-13 02:14:46,117 - crypto_system - INFO -   Quantile 0.75: fitted
+2026-01-13 02:14:46,648 - crypto_system - INFO -   Quantile 0.9: fitted
+2026-01-13 02:14:46,649 - crypto_system - INFO - GradientBoostingQuantileModel fitted
+2026-01-13 02:14:46,658 - crypto_system - INFO -   gb_quantile: MAE=0.017213, RMSE=0.021137, DirAcc=0.490, Coverage=0.740
+2026-01-13 02:14:46,658 - crypto_system - INFO - 
+Window 7/9: 2022-01-26 00:00:00 to 2022-02-19 23:00:00
+2026-01-13 02:14:46,660 - crypto_system - INFO - PersistenceModel fitted
+2026-01-13 02:14:46,662 - crypto_system - INFO -   persistence: MAE=0.018491, RMSE=0.021894, DirAcc=0.460, Coverage=0.750
+2026-01-13 02:14:46,662 - crypto_system - INFO - MovingAverageModel fitted (window=24)
+2026-01-13 02:14:46,665 - crypto_system - INFO -   moving_average: MAE=0.015826, RMSE=0.019250, DirAcc=0.460, Coverage=0.840
+2026-01-13 02:14:46,665 - crypto_system - INFO - Fitting Gradient Boosting for 5 quantiles...
+2026-01-13 02:14:47,252 - crypto_system - INFO -   Quantile 0.1: fitted
+2026-01-13 02:14:47,894 - crypto_system - INFO -   Quantile 0.25: fitted
+2026-01-13 02:14:48,574 - crypto_system - INFO -   Quantile 0.5: fitted
+2026-01-13 02:14:49,257 - crypto_system - INFO -   Quantile 0.75: fitted
+2026-01-13 02:14:49,843 - crypto_system - INFO -   Quantile 0.9: fitted
+2026-01-13 02:14:49,844 - crypto_system - INFO - GradientBoostingQuantileModel fitted
+2026-01-13 02:14:49,855 - crypto_system - INFO -   gb_quantile: MAE=0.017435, RMSE=0.020769, DirAcc=0.460, Coverage=0.670
+2026-01-13 02:14:49,855 - crypto_system - INFO - 
+Window 8/9: 2022-01-30 04:00:00 to 2022-02-24 03:00:00
+2026-01-13 02:14:49,856 - crypto_system - INFO - PersistenceModel fitted
+2026-01-13 02:14:49,859 - crypto_system - INFO -   persistence: MAE=0.017225, RMSE=0.021179, DirAcc=0.500, Coverage=0.760
+2026-01-13 02:14:49,859 - crypto_system - INFO - MovingAverageModel fitted (window=24)
+2026-01-13 02:14:49,862 - crypto_system - INFO -   moving_average: MAE=0.017234, RMSE=0.021377, DirAcc=0.500, Coverage=0.760
+2026-01-13 02:14:49,862 - crypto_system - INFO - Fitting Gradient Boosting for 5 quantiles...
+2026-01-13 02:14:50,412 - crypto_system - INFO -   Quantile 0.1: fitted
+2026-01-13 02:14:51,058 - crypto_system - INFO -   Quantile 0.25: fitted
+2026-01-13 02:14:51,784 - crypto_system - INFO -   Quantile 0.5: fitted
+2026-01-13 02:14:52,472 - crypto_system - INFO -   Quantile 0.75: fitted
+2026-01-13 02:14:53,062 - crypto_system - INFO -   Quantile 0.9: fitted
+2026-01-13 02:14:53,064 - crypto_system - INFO - GradientBoostingQuantileModel fitted
+2026-01-13 02:14:53,073 - crypto_system - INFO -   gb_quantile: MAE=0.017853, RMSE=0.021693, DirAcc=0.530, Coverage=0.620
+2026-01-13 02:14:53,073 - crypto_system - INFO - 
+Window 9/9: 2022-02-03 08:00:00 to 2022-02-28 07:00:00
+2026-01-13 02:14:53,074 - crypto_system - INFO - PersistenceModel fitted
+2026-01-13 02:14:53,077 - crypto_system - INFO -   persistence: MAE=0.021161, RMSE=0.026323, DirAcc=0.500, Coverage=0.660
+2026-01-13 02:14:53,077 - crypto_system - INFO - MovingAverageModel fitted (window=24)
+2026-01-13 02:14:53,079 - crypto_system - INFO -   moving_average: MAE=0.015472, RMSE=0.019950, DirAcc=0.500, Coverage=0.800
+2026-01-13 02:14:53,079 - crypto_system - INFO - Fitting Gradient Boosting for 5 quantiles...
+2026-01-13 02:14:53,654 - crypto_system - INFO -   Quantile 0.1: fitted
+2026-01-13 02:14:54,297 - crypto_system - INFO -   Quantile 0.25: fitted
+2026-01-13 02:14:54,986 - crypto_system - INFO -   Quantile 0.5: fitted
+2026-01-13 02:14:55,604 - crypto_system - INFO -   Quantile 0.75: fitted
+2026-01-13 02:14:56,153 - crypto_system - INFO -   Quantile 0.9: fitted
+2026-01-13 02:14:56,155 - crypto_system - INFO - GradientBoostingQuantileModel fitted
+2026-01-13 02:14:56,164 - crypto_system - INFO -   gb_quantile: MAE=0.017207, RMSE=0.021393, DirAcc=0.490, Coverage=0.730
+2026-01-13 02:14:56,164 - crypto_system - INFO - 
+Walk-forward validation complete: 27 models trained
+2026-01-13 02:14:56,165 - crypto_system - INFO - 
+Walk-Forward Validation Summary:
+2026-01-13 02:14:56,167 - crypto_system - INFO - 
+            Model  MAE_Mean   MAE_Std  RMSE_Mean  RMSE_Std  Directional_Acc_Mean  Directional_Acc_Std  Coverage_Mean  Coverage_Std
+1  moving_average  0.016512  0.001241   0.020650  0.001788              0.490000             0.014142       0.795556      0.042976
+2     gb_quantile  0.017348  0.001298   0.021530  0.001922              0.518889             0.046772       0.688889      0.061363
+0     persistence  0.022441  0.005304   0.026975  0.005537              0.496667             0.016997       0.615556      0.131412
+2026-01-13 02:14:56,168 - crypto_system - INFO - Initialized ModelEvaluator
+================================================================================
+CRYPTOCURRENCY PREDICTION SYSTEM - COMPONENT TESTS
+================================================================================
+
+Test Started: 2026-01-13 02:14:26.047106
+
+Test 1: Configuration Module
+✓ Configuration loaded successfully
+  Assets: ['BTCUSDT', 'ETHUSDT']
+  Timeframe: 1h
+
+Test 2: Utilities Module
+✓ Utilities module working
+  Returns calculated: 0.0100
+  Volatility calculated: 0.0001
+
+Test 3: Feature Engineering Module
+✓ Feature engineering working
+  Features created: 169 columns
+  Observations: 496
+
+Test 4: Regime Detection Module
+✓ Regime detection working
+  Regimes detected: 5
+  Regime distribution: {0: 1000}
+
+Test 5: Models Module
+✓ Models working
+  Persistence prediction: -0.028133
+  GB prediction: -0.013687
+  GB prediction interval (90%): [-0.030359, 0.021440]
+
+Test 6: Walk-Forward Validation Module
+✓ Walk-forward validation working
+  Windows validated: 9
+  Models tested: 3
+  Best model (RMSE): moving_average
+
+Test 7: Evaluation Module
+✓ Evaluation working
+  model_a: MAE=0.007673, RMSE=0.009603
+  model_b: MAE=0.011996, RMSE=0.014976
+
+================================================================================
+TEST SUMMARY
+================================================================================
+
+Tests Passed: 7/7
+  config              : ✓ PASSED
+  utils               : ✓ PASSED
+  feature_engineering : ✓ PASSED
+  regime_detection    : ✓ PASSED
+  models              : ✓ PASSED
+  walk_forward        : ✓ PASSED
+  evaluation          : ✓ PASSED
+
+Test Completed: 2026-01-13 02:14:56.168700
+
+⚠️  6 test(s) failed. Please check errors above.

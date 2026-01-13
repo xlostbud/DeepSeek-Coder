@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "<string>", line 9, in <module>
+NameError: name 'pd' is not defined
+✗ Utilities test failed: name 'pd' is not defined
+Test result: False

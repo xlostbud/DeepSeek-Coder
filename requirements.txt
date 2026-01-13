@@ -1,0 +1,24 @@
+# Core dependencies
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+scikit-learn>=1.3.0
+
+# Statistical modeling
+hmmlearn>=0.3.0
+
+# Data fetching
+requests>=2.31.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Deep learning (optional)
+# Uncomment if you want to use LSTM models
+# tensorflow>=2.13.0
+# keras>=2.13.0
+
+# Utilities
+python-dateutil>=2.8.2
+pytz>=2023.3

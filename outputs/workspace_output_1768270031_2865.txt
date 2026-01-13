@@ -1,0 +1,7 @@
+2026-01-13 02:07:13,260 - crypto_system - INFO - Initialized MovingAverageModel
+Traceback (most recent call last):
+  File "<string>", line 24, in <module>
+  File "/workspace/models.py", line 114, in fit
+    self.ma_value = y.rolling(window=self.window).mean().iloc[-1]
+                    ^^^^^^^^^
+AttributeError: 'numpy.ndarray' object has no attribute 'rolling'

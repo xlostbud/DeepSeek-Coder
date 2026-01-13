@@ -1,0 +1,6 @@
+Test results: {'config': True, 'utils': True, 'feature_engineering': True, 'regime_detection': True, 'models': True, 'walk_forward': True, 'evaluation': True}
+Passed: 7, Total: 7
+Sum of values: 7
+Passed == total: True
+
+🎉 All tests passed! System is ready to use.

@@ -1,0 +1,50 @@
+Test 1: Configuration Module
+✓ Configuration loaded successfully
+  Assets: ['BTCUSDT', 'ETHUSDT']
+  Timeframe: 1h
+
+Test 2: Utilities Module
+✓ Utilities module working
+  Returns calculated: 0.0100
+✗ Utilities test failed: -1
+
+Test 3: Feature Engineering Module
+✓ Feature engineering working
+  Features created: 169 columns
+  Observations: 496
+
+Test 4: Regime Detection Module
+✓ Regime detection working
+  Regimes detected: 5
+  Regime distribution: {0: 1000}
+
+Test 5: Models Module
+✗ Models test failed: 'numpy.ndarray' object has no attribute 'iloc'
+
+Test 6: Walk-Forward Validation Module
+✓ Walk-forward validation working
+  Windows validated: 9
+  Models tested: 3
+  Best model (RMSE): moving_average
+
+Test 7: Evaluation Module
+✓ Evaluation working
+  model_a: MAE=0.007673, RMSE=0.009603
+  model_b: MAE=0.011996, RMSE=0.014976
+
+================================================================================
+TEST SUMMARY
+================================================================================
+
+Tests Passed: 5/7
+  config              : ✓ PASSED
+  utils               : ✗ FAILED
+  feature_engineering : ✓ PASSED
+  regime_detection    : ✓ PASSED
+  models              : ✗ FAILED
+  walk_forward        : ✓ PASSED
+  evaluation          : ✓ PASSED
+
+Test Completed: 2026-01-13 02:07:04.518166
+
+⚠️  6 test(s) failed. Please check errors above.

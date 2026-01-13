@@ -1,0 +1,59 @@
+2026-01-13 02:05:11,054 - crypto_system - INFO - Initialized FeatureEngineer
+2026-01-13 02:05:11,054 - crypto_system - INFO - Creating features for 500 observations
+2026-01-13 02:05:11,107 - crypto_system - INFO - Features created: 169 columns, 0 observations (removed 500 with NaN)
+2026-01-13 02:05:12,216 - crypto_system - INFO - Initialized RegimeDetector
+2026-01-13 02:05:12,216 - crypto_system - INFO - Detecting market regimes...
+2026-01-13 02:05:12,243 - crypto_system - INFO - Initialized ModelEvaluator
+================================================================================
+CRYPTOCURRENCY PREDICTION SYSTEM - COMPONENT TESTS
+================================================================================
+
+Test Started: 2026-01-13 02:05:11.042201
+
+Test 1: Configuration Module
+✓ Configuration loaded successfully
+  Assets: ['BTCUSDT', 'ETHUSDT']
+  Timeframe: 1h
+
+Test 2: Utilities Module
+✓ Utilities module working
+  Returns calculated: 0.0100
+✗ Utilities test failed: -1
+
+Test 3: Feature Engineering Module
+✓ Feature engineering working
+  Features created: 169 columns
+  Observations: 0
+
+Test 4: Regime Detection Module
+✗ Regime detection test failed: 'RegimeConfig' object has no attribute 'min_obs_per_regime'
+
+Test 5: Models Module
+Warning: TensorFlow not available. LSTM models will be disabled.
+✗ Models test failed: name 'keras' is not defined
+
+Test 6: Walk-Forward Validation Module
+Warning: TensorFlow not available. LSTM models will be disabled.
+✗ Walk-forward validation test failed: name 'keras' is not defined
+
+Test 7: Evaluation Module
+✓ Evaluation working
+  model_a: MAE=0.007673, RMSE=0.009603
+  model_b: MAE=0.011996, RMSE=0.014976
+
+================================================================================
+TEST SUMMARY
+================================================================================
+
+Tests Passed: 3/7
+  config              : ✓ PASSED
+  utils               : ✗ FAILED
+  feature_engineering : ✓ PASSED
+  regime_detection    : ✗ FAILED
+  models              : ✗ FAILED
+  walk_forward        : ✗ FAILED
+  evaluation          : ✓ PASSED
+
+Test Completed: 2026-01-13 02:05:12.243634
+
+⚠️  6 test(s) failed. Please check errors above.

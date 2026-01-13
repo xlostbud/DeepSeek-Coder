@@ -1,0 +1,14 @@
+-rw-r--r-- 1 root root  15K Jan 13 02:02 README.md
+-rw-r--r-- 1 root root  11K Jan 13 02:17 SYSTEM_SUMMARY.md
+-rw-r--r-- 1 root root 5.7K Jan 13 02:05 config.py
+-rw-r--r-- 1 root root  13K Jan 13 01:55 data_ingestion.py
+-rw-r--r-- 1 root root  20K Jan 13 02:01 evaluation.py
+-rw-r--r-- 1 root root  15K Jan 13 02:05 feature_engineering.py
+-rw-r--r-- 1 root root  20K Jan 13 02:07 models.py
+-rw-r--r-- 1 root root  15K Jan 13 02:01 pipeline.py
+-rw-r--r-- 1 root root  14K Jan 13 01:57 regime_detection.py
+-rw-r--r-- 1 root root  363 Jan 13 02:01 requirements.txt
+-rw-r--r-- 1 root root 9.0K Jan 13 02:15 run_all_tests.py
+-rw-r--r-- 1 root root 2.2K Jan 13 02:16 todo.md
+-rw-r--r-- 1 root root 8.8K Jan 13 01:55 utils.py
+-rw-r--r-- 1 root root  16K Jan 13 01:59 walk_forward_validation.py

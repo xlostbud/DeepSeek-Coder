@@ -1,0 +1,40 @@
+2026-01-13 02:08:47,135 - crypto_system - INFO - Initialized FeatureEngineer
+2026-01-13 02:08:47,135 - crypto_system - INFO - Creating features for 500 observations
+2026-01-13 02:08:47,188 - crypto_system - INFO - Features created: 169 columns, 496 observations (removed 4 with target NaN)
+2026-01-13 02:08:48,085 - crypto_system - INFO - Initialized RegimeDetector
+2026-01-13 02:08:48,085 - crypto_system - INFO - Detecting market regimes...
+Model is not converging.  Current: 3272.650779095937 is not greater than 3272.8814136015985. Delta is -0.23063450566132815
+2026-01-13 02:08:48,115 - crypto_system - ERROR - Error in HMM regime detection: 'float' object does not support item assignment
+2026-01-13 02:08:48,117 - crypto_system - INFO - Trend regime detection completed
+2026-01-13 02:08:48,118 - crypto_system - INFO - Volatility regime detection completed
+2026-01-13 02:08:48,118 - crypto_system - INFO - Regime detection complete. Added 5 regime columns
+2026-01-13 02:08:48,133 - crypto_system - INFO - Initialized PersistenceModel
+2026-01-13 02:08:48,133 - crypto_system - INFO - PersistenceModel fitted
+2026-01-13 02:08:48,133 - crypto_system - INFO - Initialized MovingAverageModel
+2026-01-13 02:08:48,134 - crypto_system - INFO - MovingAverageModel fitted (window=24)
+2026-01-13 02:08:48,134 - crypto_system - INFO - Initialized GradientBoostingQuantileModel
+2026-01-13 02:08:48,134 - crypto_system - INFO - Fitting Gradient Boosting for 5 quantiles...
+2026-01-13 02:08:48,432 - crypto_system - INFO -   Quantile 0.1: fitted
+2026-01-13 02:08:48,767 - crypto_system - INFO -   Quantile 0.25: fitted
+2026-01-13 02:08:49,142 - crypto_system - INFO -   Quantile 0.5: fitted
+2026-01-13 02:08:49,483 - crypto_system - INFO -   Quantile 0.75: fitted
+2026-01-13 02:08:49,774 - crypto_system - INFO -   Quantile 0.9: fitted
+2026-01-13 02:08:49,775 - crypto_system - INFO - GradientBoostingQuantileModel fitted
+2026-01-13 02:08:49,782 - crypto_system - INFO - Initialized WalkForwardValidator
+2026-01-13 02:08:49,783 - crypto_system - INFO -   Initial train size: 500
+2026-01-13 02:08:49,783 - crypto_system - INFO -   Step size: 100
+2026-01-13 02:08:49,783 - crypto_system - INFO -   Min train size: 300
+2026-01-13 02:08:49,783 - crypto_system - INFO - Starting walk-forward validation...
+2026-01-13 02:08:49,783 - crypto_system - INFO - Created 9 walk-forward windows
+2026-01-13 02:08:49,783 - crypto_system - INFO - Initialized PersistenceModel
+2026-01-13 02:08:49,783 - crypto_system - INFO - Initialized MovingAverageModel
+2026-01-13 02:08:49,783 - crypto_system - INFO - Initialized GradientBoostingQuantileModel
+2026-01-13 02:08:49,783 - crypto_system - INFO - 
+Window 1/9: 2022-01-01 00:00:00 to 2022-01-25 23:00:00
+2026-01-13 02:08:49,784 - crypto_system - INFO - PersistenceModel fitted
+2026-01-13 02:08:49,788 - crypto_system - INFO -   persistence: MAE=0.018744, RMSE=0.023449, DirAcc=0.510, Coverage=0.670
+2026-01-13 02:08:49,788 - crypto_system - INFO - MovingAverageModel fitted (window=24)
+2026-01-13 02:08:49,790 - crypto_system - INFO -   moving_average: MAE=0.018416, RMSE=0.023591, DirAcc=0.490, Coverage=0.720
+2026-01-13 02:08:49,790 - crypto_system - INFO - Fitting Gradient Boosting for 5 quantiles...
+2026-01-13 02:08:50,347 - crypto_system - INFO -   Quantile 0.1: fitted
+2026-01-13 02:08:50,978 - crypto_system - INFO -   Quantile 0.25: fitted

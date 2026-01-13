@@ -1,0 +1,212 @@
+2026-01-13 02:05:54,196 - crypto_system - INFO - Initialized FeatureEngineer
+2026-01-13 02:05:54,196 - crypto_system - INFO - Creating features for 500 observations
+2026-01-13 02:05:54,249 - crypto_system - INFO - Features created: 169 columns, 496 observations (removed 4 with target NaN)
+2026-01-13 02:05:55,192 - crypto_system - INFO - Initialized RegimeDetector
+2026-01-13 02:05:55,192 - crypto_system - INFO - Detecting market regimes...
+Model is not converging.  Current: 3272.650779095937 is not greater than 3272.8814136015985. Delta is -0.23063450566132815
+2026-01-13 02:05:55,231 - crypto_system - ERROR - Error in HMM regime detection: 'float' object does not support item assignment
+2026-01-13 02:05:55,233 - crypto_system - INFO - Trend regime detection completed
+2026-01-13 02:05:55,234 - crypto_system - INFO - Volatility regime detection completed
+2026-01-13 02:05:55,234 - crypto_system - INFO - Regime detection complete. Added 5 regime columns
+2026-01-13 02:05:55,253 - crypto_system - INFO - Initialized PersistenceModel
+2026-01-13 02:05:55,255 - crypto_system - INFO - Initialized WalkForwardValidator
+2026-01-13 02:05:55,255 - crypto_system - INFO -   Initial train size: 500
+2026-01-13 02:05:55,255 - crypto_system - INFO -   Step size: 100
+2026-01-13 02:05:55,255 - crypto_system - INFO -   Min train size: 300
+2026-01-13 02:05:55,255 - crypto_system - INFO - Starting walk-forward validation...
+2026-01-13 02:05:55,255 - crypto_system - INFO - Created 9 walk-forward windows
+2026-01-13 02:05:55,255 - crypto_system - INFO - Initialized PersistenceModel
+2026-01-13 02:05:55,255 - crypto_system - INFO - Initialized MovingAverageModel
+2026-01-13 02:05:55,255 - crypto_system - INFO - Initialized GradientBoostingQuantileModel
+2026-01-13 02:05:55,255 - crypto_system - INFO - 
+Window 1/9: 2022-01-01 00:00:00 to 2022-01-25 23:00:00
+2026-01-13 02:05:55,257 - crypto_system - INFO - PersistenceModel fitted
+2026-01-13 02:05:55,257 - crypto_system - ERROR - Error in model persistence for window 1: name 'stats' is not defined
+2026-01-13 02:05:55,257 - crypto_system - INFO - MovingAverageModel fitted (window=24)
+2026-01-13 02:05:55,257 - crypto_system - ERROR - Error in model moving_average for window 1: name 'stats' is not defined
+2026-01-13 02:05:55,257 - crypto_system - INFO - Fitting Gradient Boosting for 5 quantiles...
+2026-01-13 02:05:55,843 - crypto_system - INFO -   Quantile 0.1: fitted
+2026-01-13 02:05:56,475 - crypto_system - INFO -   Quantile 0.25: fitted
+2026-01-13 02:05:57,137 - crypto_system - INFO -   Quantile 0.5: fitted
+2026-01-13 02:05:57,751 - crypto_system - INFO -   Quantile 0.75: fitted
+2026-01-13 02:05:58,285 - crypto_system - INFO -   Quantile 0.9: fitted
+2026-01-13 02:05:58,286 - crypto_system - INFO - GradientBoostingQuantileModel fitted
+2026-01-13 02:05:58,296 - crypto_system - INFO -   gb_quantile: MAE=0.019820, RMSE=0.025944, DirAcc=0.450, Coverage=0.580
+2026-01-13 02:05:58,296 - crypto_system - INFO - 
+Window 2/9: 2022-01-05 04:00:00 to 2022-01-30 03:00:00
+2026-01-13 02:05:58,297 - crypto_system - INFO - PersistenceModel fitted
+2026-01-13 02:05:58,297 - crypto_system - ERROR - Error in model persistence for window 2: name 'stats' is not defined
+2026-01-13 02:05:58,297 - crypto_system - INFO - MovingAverageModel fitted (window=24)
+2026-01-13 02:05:58,297 - crypto_system - ERROR - Error in model moving_average for window 2: name 'stats' is not defined
+2026-01-13 02:05:58,297 - crypto_system - INFO - Fitting Gradient Boosting for 5 quantiles...
+2026-01-13 02:05:58,818 - crypto_system - INFO -   Quantile 0.1: fitted
+2026-01-13 02:05:59,458 - crypto_system - INFO -   Quantile 0.25: fitted
+2026-01-13 02:06:00,110 - crypto_system - INFO -   Quantile 0.5: fitted
+2026-01-13 02:06:00,728 - crypto_system - INFO -   Quantile 0.75: fitted
+2026-01-13 02:06:01,263 - crypto_system - INFO -   Quantile 0.9: fitted
+2026-01-13 02:06:01,265 - crypto_system - INFO - GradientBoostingQuantileModel fitted
+2026-01-13 02:06:01,274 - crypto_system - INFO -   gb_quantile: MAE=0.015347, RMSE=0.020055, DirAcc=0.580, Coverage=0.800
+2026-01-13 02:06:01,274 - crypto_system - INFO - 
+Window 3/9: 2022-01-09 08:00:00 to 2022-02-03 07:00:00
+2026-01-13 02:06:01,276 - crypto_system - INFO - PersistenceModel fitted
+2026-01-13 02:06:01,276 - crypto_system - ERROR - Error in model persistence for window 3: name 'stats' is not defined
+2026-01-13 02:06:01,276 - crypto_system - INFO - MovingAverageModel fitted (window=24)
+2026-01-13 02:06:01,276 - crypto_system - ERROR - Error in model moving_average for window 3: name 'stats' is not defined
+2026-01-13 02:06:01,276 - crypto_system - INFO - Fitting Gradient Boosting for 5 quantiles...
+2026-01-13 02:06:01,787 - crypto_system - INFO -   Quantile 0.1: fitted
+2026-01-13 02:06:02,416 - crypto_system - INFO -   Quantile 0.25: fitted
+2026-01-13 02:06:03,080 - crypto_system - INFO -   Quantile 0.5: fitted
+2026-01-13 02:06:03,692 - crypto_system - INFO -   Quantile 0.75: fitted
+2026-01-13 02:06:04,204 - crypto_system - INFO -   Quantile 0.9: fitted
+2026-01-13 02:06:04,206 - crypto_system - INFO - GradientBoostingQuantileModel fitted
+2026-01-13 02:06:04,215 - crypto_system - INFO -   gb_quantile: MAE=0.017277, RMSE=0.021296, DirAcc=0.540, Coverage=0.680
+2026-01-13 02:06:04,215 - crypto_system - INFO - 
+Window 4/9: 2022-01-13 12:00:00 to 2022-02-07 11:00:00
+2026-01-13 02:06:04,216 - crypto_system - INFO - PersistenceModel fitted
+2026-01-13 02:06:04,216 - crypto_system - ERROR - Error in model persistence for window 4: name 'stats' is not defined
+2026-01-13 02:06:04,217 - crypto_system - INFO - MovingAverageModel fitted (window=24)
+2026-01-13 02:06:04,217 - crypto_system - ERROR - Error in model moving_average for window 4: name 'stats' is not defined
+2026-01-13 02:06:04,217 - crypto_system - INFO - Fitting Gradient Boosting for 5 quantiles...
+2026-01-13 02:06:04,734 - crypto_system - INFO -   Quantile 0.1: fitted
+2026-01-13 02:06:05,351 - crypto_system - INFO -   Quantile 0.25: fitted
+2026-01-13 02:06:06,011 - crypto_system - INFO -   Quantile 0.5: fitted
+2026-01-13 02:06:06,626 - crypto_system - INFO -   Quantile 0.75: fitted
+2026-01-13 02:06:07,147 - crypto_system - INFO -   Quantile 0.9: fitted
+2026-01-13 02:06:07,149 - crypto_system - INFO - GradientBoostingQuantileModel fitted
+2026-01-13 02:06:07,158 - crypto_system - INFO -   gb_quantile: MAE=0.018485, RMSE=0.022921, DirAcc=0.540, Coverage=0.680
+2026-01-13 02:06:07,158 - crypto_system - INFO - 
+Window 5/9: 2022-01-17 16:00:00 to 2022-02-11 15:00:00
+2026-01-13 02:06:07,159 - crypto_system - INFO - PersistenceModel fitted
+2026-01-13 02:06:07,160 - crypto_system - ERROR - Error in model persistence for window 5: name 'stats' is not defined
+2026-01-13 02:06:07,160 - crypto_system - INFO - MovingAverageModel fitted (window=24)
+2026-01-13 02:06:07,160 - crypto_system - ERROR - Error in model moving_average for window 5: name 'stats' is not defined
+2026-01-13 02:06:07,160 - crypto_system - INFO - Fitting Gradient Boosting for 5 quantiles...
+2026-01-13 02:06:07,711 - crypto_system - INFO -   Quantile 0.1: fitted
+2026-01-13 02:06:08,330 - crypto_system - INFO -   Quantile 0.25: fitted
+2026-01-13 02:06:08,983 - crypto_system - INFO -   Quantile 0.5: fitted
+2026-01-13 02:06:09,580 - crypto_system - INFO -   Quantile 0.75: fitted
+2026-01-13 02:06:10,091 - crypto_system - INFO -   Quantile 0.9: fitted
+2026-01-13 02:06:10,092 - crypto_system - INFO - GradientBoostingQuantileModel fitted
+2026-01-13 02:06:10,101 - crypto_system - INFO -   gb_quantile: MAE=0.015492, RMSE=0.018559, DirAcc=0.590, Coverage=0.700
+2026-01-13 02:06:10,101 - crypto_system - INFO - 
+Window 6/9: 2022-01-21 20:00:00 to 2022-02-15 19:00:00
+2026-01-13 02:06:10,103 - crypto_system - INFO - PersistenceModel fitted
+2026-01-13 02:06:10,103 - crypto_system - ERROR - Error in model persistence for window 6: name 'stats' is not defined
+2026-01-13 02:06:10,103 - crypto_system - INFO - MovingAverageModel fitted (window=24)
+2026-01-13 02:06:10,103 - crypto_system - ERROR - Error in model moving_average for window 6: name 'stats' is not defined
+2026-01-13 02:06:10,103 - crypto_system - INFO - Fitting Gradient Boosting for 5 quantiles...
+2026-01-13 02:06:10,614 - crypto_system - INFO -   Quantile 0.1: fitted
+2026-01-13 02:06:11,228 - crypto_system - INFO -   Quantile 0.25: fitted
+2026-01-13 02:06:11,891 - crypto_system - INFO -   Quantile 0.5: fitted
+2026-01-13 02:06:12,535 - crypto_system - INFO -   Quantile 0.75: fitted
+2026-01-13 02:06:13,054 - crypto_system - INFO -   Quantile 0.9: fitted
+2026-01-13 02:06:13,056 - crypto_system - INFO - GradientBoostingQuantileModel fitted
+2026-01-13 02:06:13,065 - crypto_system - INFO -   gb_quantile: MAE=0.017213, RMSE=0.021137, DirAcc=0.490, Coverage=0.740
+2026-01-13 02:06:13,065 - crypto_system - INFO - 
+Window 7/9: 2022-01-26 00:00:00 to 2022-02-19 23:00:00
+2026-01-13 02:06:13,066 - crypto_system - INFO - PersistenceModel fitted
+2026-01-13 02:06:13,066 - crypto_system - ERROR - Error in model persistence for window 7: name 'stats' is not defined
+2026-01-13 02:06:13,066 - crypto_system - INFO - MovingAverageModel fitted (window=24)
+2026-01-13 02:06:13,066 - crypto_system - ERROR - Error in model moving_average for window 7: name 'stats' is not defined
+2026-01-13 02:06:13,066 - crypto_system - INFO - Fitting Gradient Boosting for 5 quantiles...
+2026-01-13 02:06:13,651 - crypto_system - INFO -   Quantile 0.1: fitted
+2026-01-13 02:06:14,270 - crypto_system - INFO -   Quantile 0.25: fitted
+2026-01-13 02:06:14,929 - crypto_system - INFO -   Quantile 0.5: fitted
+2026-01-13 02:06:15,576 - crypto_system - INFO -   Quantile 0.75: fitted
+2026-01-13 02:06:16,120 - crypto_system - INFO -   Quantile 0.9: fitted
+2026-01-13 02:06:16,122 - crypto_system - INFO - GradientBoostingQuantileModel fitted
+2026-01-13 02:06:16,131 - crypto_system - INFO -   gb_quantile: MAE=0.017435, RMSE=0.020769, DirAcc=0.460, Coverage=0.670
+2026-01-13 02:06:16,131 - crypto_system - INFO - 
+Window 8/9: 2022-01-30 04:00:00 to 2022-02-24 03:00:00
+2026-01-13 02:06:16,132 - crypto_system - INFO - PersistenceModel fitted
+2026-01-13 02:06:16,132 - crypto_system - ERROR - Error in model persistence for window 8: name 'stats' is not defined
+2026-01-13 02:06:16,132 - crypto_system - INFO - MovingAverageModel fitted (window=24)
+2026-01-13 02:06:16,132 - crypto_system - ERROR - Error in model moving_average for window 8: name 'stats' is not defined
+2026-01-13 02:06:16,132 - crypto_system - INFO - Fitting Gradient Boosting for 5 quantiles...
+2026-01-13 02:06:16,664 - crypto_system - INFO -   Quantile 0.1: fitted
+2026-01-13 02:06:17,271 - crypto_system - INFO -   Quantile 0.25: fitted
+2026-01-13 02:06:17,940 - crypto_system - INFO -   Quantile 0.5: fitted
+2026-01-13 02:06:18,583 - crypto_system - INFO -   Quantile 0.75: fitted
+2026-01-13 02:06:19,153 - crypto_system - INFO -   Quantile 0.9: fitted
+2026-01-13 02:06:19,155 - crypto_system - INFO - GradientBoostingQuantileModel fitted
+2026-01-13 02:06:19,164 - crypto_system - INFO -   gb_quantile: MAE=0.017853, RMSE=0.021693, DirAcc=0.530, Coverage=0.620
+2026-01-13 02:06:19,164 - crypto_system - INFO - 
+Window 9/9: 2022-02-03 08:00:00 to 2022-02-28 07:00:00
+2026-01-13 02:06:19,165 - crypto_system - INFO - PersistenceModel fitted
+2026-01-13 02:06:19,165 - crypto_system - ERROR - Error in model persistence for window 9: name 'stats' is not defined
+2026-01-13 02:06:19,166 - crypto_system - INFO - MovingAverageModel fitted (window=24)
+2026-01-13 02:06:19,166 - crypto_system - ERROR - Error in model moving_average for window 9: name 'stats' is not defined
+2026-01-13 02:06:19,166 - crypto_system - INFO - Fitting Gradient Boosting for 5 quantiles...
+2026-01-13 02:06:19,729 - crypto_system - INFO -   Quantile 0.1: fitted
+2026-01-13 02:06:20,341 - crypto_system - INFO -   Quantile 0.25: fitted
+2026-01-13 02:06:21,017 - crypto_system - INFO -   Quantile 0.5: fitted
+2026-01-13 02:06:21,635 - crypto_system - INFO -   Quantile 0.75: fitted
+2026-01-13 02:06:22,184 - crypto_system - INFO -   Quantile 0.9: fitted
+2026-01-13 02:06:22,186 - crypto_system - INFO - GradientBoostingQuantileModel fitted
+2026-01-13 02:06:22,195 - crypto_system - INFO -   gb_quantile: MAE=0.017207, RMSE=0.021393, DirAcc=0.490, Coverage=0.730
+2026-01-13 02:06:22,195 - crypto_system - INFO - 
+Walk-forward validation complete: 27 models trained
+2026-01-13 02:06:22,196 - crypto_system - INFO - 
+Walk-Forward Validation Summary:
+2026-01-13 02:06:22,198 - crypto_system - INFO - 
+            Model  MAE_Mean   MAE_Std  RMSE_Mean  RMSE_Std  Directional_Acc_Mean  Directional_Acc_Std  Coverage_Mean  Coverage_Std
+2     gb_quantile  0.017348  0.001298    0.02153  0.001922              0.518889             0.046772       0.688889      0.061363
+0     persistence       NaN       NaN        NaN       NaN                   NaN                  NaN            NaN           NaN
+1  moving_average       NaN       NaN        NaN       NaN                   NaN                  NaN            NaN           NaN
+2026-01-13 02:06:22,199 - crypto_system - INFO - Initialized ModelEvaluator
+================================================================================
+CRYPTOCURRENCY PREDICTION SYSTEM - COMPONENT TESTS
+================================================================================
+
+Test Started: 2026-01-13 02:05:54.185178
+
+Test 1: Configuration Module
+✓ Configuration loaded successfully
+  Assets: ['BTCUSDT', 'ETHUSDT']
+  Timeframe: 1h
+
+Test 2: Utilities Module
+✓ Utilities module working
+  Returns calculated: 0.0100
+✗ Utilities test failed: -1
+
+Test 3: Feature Engineering Module
+✓ Feature engineering working
+  Features created: 169 columns
+  Observations: 496
+
+Test 4: Regime Detection Module
+✓ Regime detection working
+  Regimes detected: 5
+  Regime distribution: {0: 1000}
+
+Test 5: Models Module
+✗ Models test failed: 'numpy.ndarray' object has no attribute 'iloc'
+
+Test 6: Walk-Forward Validation Module
+✓ Walk-forward validation working
+  Windows validated: 9
+  Models tested: 3
+  Best model (RMSE): gb_quantile
+
+Test 7: Evaluation Module
+✓ Evaluation working
+  model_a: MAE=0.007673, RMSE=0.009603
+  model_b: MAE=0.011996, RMSE=0.014976
+
+================================================================================
+TEST SUMMARY
+================================================================================
+
+Tests Passed: 5/7
+  config              : ✓ PASSED
+  utils               : ✗ FAILED
+  feature_engineering : ✓ PASSED
+  regime_detection    : ✓ PASSED
+  models              : ✗ FAILED
+  walk_forward        : ✓ PASSED
+  evaluation          : ✓ PASSED
+
+Test Completed: 2026-01-13 02:06:22.199654
+
+⚠️  6 test(s) failed. Please check errors above.

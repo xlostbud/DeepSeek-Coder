@@ -1,0 +1,6 @@
+Test 1: Configuration Module
+✓ Configuration loaded successfully
+  Assets: ['BTCUSDT', 'ETHUSDT']
+  Timeframe: 1h
+
+Test 2: Utilities Module

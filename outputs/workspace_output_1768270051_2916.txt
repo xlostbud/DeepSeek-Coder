@@ -1,0 +1,15 @@
+TEST SUMMARY
+================================================================================
+
+Tests Passed: 6/7
+  config              : ✓ PASSED
+  utils               : ✗ FAILED
+  feature_engineering : ✓ PASSED
+  regime_detection    : ✓ PASSED
+  models              : ✓ PASSED
+  walk_forward        : ✓ PASSED
+  evaluation          : ✓ PASSED
+
+Test Completed: 2026-01-13 02:08:02.758214
+
+⚠️  6 test(s) failed. Please check errors above.
